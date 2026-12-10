@@ -13,7 +13,7 @@
 
   <!-- Quick Telemetry & Social Channels -->
   <p align="center">
-    <a href="https://vishal-rao28.github.io/Vishal-s-portfolio/" target="_blank">
+    <a href="https://Vishal-iOS-Labs.github.io/Vishal-s-portfolio/" target="_blank">
       <img src="https://img.shields.io/badge/Live_Portfolio-0A84FF?style=for-the-badge&logo=apple&logoColor=white" alt="Portfolio Website" />
     </a>
     <a href="https://linkedin.com/in/vishal-rao-173a232b9" target="_blank">
